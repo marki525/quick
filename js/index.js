@@ -3,13 +3,13 @@
 //    Replace the placeholder names and roles below with your actual members!
 // ============================================================================
 const groupMembers = [
-  { name: "Cruz", role: "Leader / Developer" },
-  { name: "Goliman", role: "Assistant Developer" },
-  { name: "Amparado", role: "Research" },
-  { name: "Flores", role: "PPT Manager" },
-  { name: "Amida", role: "PPT" },
-  {name: "Laroya", role:"PPT"},
-  {name: "Eustaquio", role:"PPT"}
+  { name: "Member 1 Cruz", role: "Leader / Developer" },
+  { name: "Member 2 Goliman", role: "Assistant Developer" },
+  { name: "Member 3 Amparado", role: "Research" },
+  { name: "Member 4 Flores", role: "PPT Manager" },
+  { name: "Member 5 Amida", role: "PPT" },
+  {name: "Member 6 Laroya", role:"PPT"},
+  {name: "Member 7 Eustaquio", role:"PPT"}
 ];
 
 // ============================================================================
@@ -22,61 +22,61 @@ const shopProducts = {
     {
       name: "Chickenjoy",
       price: 98,
-      image: "https://queen.jollibee.com.ph/2022/01/1pc-Chickenjoy-Solo.png",
+      image: "IMG/jollibee-chickenjoy.png",
       fallback: "chickenJoy.jpg"
     },
     {
       name: "Jolly Spaghetti",
       price: 72,
-      image: "https://queen.jollibee.com.ph/2022/01/Jolly-Spaghetti-Solo.png",
+      image: "IMG/jollibee-jolly-spaghetti.png",
       fallback: "jollySpaghetti.jfif"
     },
     {
       name: "Burger Steak",
       price: 70,
-      image: "https://queen.jollibee.com.ph/2022/01/1pc-Burger-Steak-Solo.png",
+      image: "IMG/jollibee-burger-steak.png",
       fallback: "Messenger_creation_0E92F497-328D-4D8B-8586-529C6F4DF676.jpeg"
     },
     {
       name: "Burger Steak with Rice",
       price: 90,
-      image: "https://queen.jollibee.com.ph/2022/01/2pc-Burger-Steak-Solo.png",
+      image: "IMG/jollibee-burger-steak-with-rice.png",
       fallback: "Messenger_creation_10BA21C4-C9C4-4E36-8E93-8CAA0A2FE152.jpeg"
     },
     {
       name: "Chicken Nuggets",
       price: 106,
-      image: "https://queen.jollibee.com.ph/2023/05/6pc-Chicken-Nuggets-Solo.png",
+      image: "IMG/jollibee-chicken-nuggets.png",
       fallback: "Messenger_creation_153DE93A-09CA-4B07-8B2D-6A2E0DCF9F02.jpeg"
     },
     {
       name: "Yumburger",
       price: 51,
-      image: "https://queen.jollibee.com.ph/2022/01/Yumburger-Solo.png",
+      image: "IMG/jollibee-yumburger.png",
       fallback: "Messenger_creation_45892409-AEEA-41EF-96ED-F6C9EB4DC007.jpeg"
     },
     {
       name: "Peach Mango Pie",
       price: 45,
-      image: "https://queen.jollibee.com.ph/2022/01/Peach-Mango-Pie.png",
+      image: "IMG/jollibee-peach-mango-pie.png",
       fallback: "Messenger_creation_632458FB-7FB9-476D-8259-D8DC770E73DB.jpeg"
     },
     {
       name: "Coke Float",
       price: 80,
-      image: "https://queen.jollibee.com.ph/2022/01/Coke-Float.png",
+      image: "IMG/jollibee-coke-float.png",
       fallback: "Messenger_creation_851D4B2B-60B8-4530-A7B1-686F55E40931.jpeg"
     },
     {
       name: "Chocolate Sundae",
       price: 54,
-      image: "https://queen.jollibee.com.ph/2022/01/Choco-Sundae.png",
+      image: "IMG/jollibee-chocolate-sundae.png",
       fallback: "Messenger_creation_A7E905AC-C151-4CA5-A0AA-A9108CB4B7B0.jpeg"
     },
     {
       name: "Palabok Fiesta",
       price: 159,
-      image: "https://queen.jollibee.com.ph/2022/01/Palabok-Solo.png",
+      image: "IMG/jollibee-palabok-fiesta.png",
       fallback: "Messenger_creation_C843B5E8-51BF-4940-9056-D70C6EE5E543.jpeg"
     }
   ],
@@ -84,61 +84,61 @@ const shopProducts = {
     {
       name: "McChicken",
       price: 145,
-      image: "https://www.mcdonalds.com.ph/storage/foods/October2023/McChicken-Solo.png",
+      image: "IMG/macdo-mcchicken.png",
       fallback: "macdo-mcchicken.svg"
     },
     {
       name: "Big Mac",
       price: 189,
-      image: "https://www.mcdonalds.com.ph/storage/foods/October2023/Big-Mac-Solo.png",
+      image: "IMG/macdo-big-mac.png",
       fallback: "macdo-big-mac.svg"
     },
     {
       name: "Cheeseburger",
       price: 79,
-      image: "https://www.mcdonalds.com.ph/storage/foods/October2023/Cheeseburger-Solo.png",
+      image: "IMG/macdo-cheeseburger.png",
       fallback: "macdo-cheeseburger.svg"
     },
     {
       name: "Chicken McDo with Rice",
       price: 99,
-      image: "https://www.mcdonalds.com.ph/storage/foods/October2023/1pc-Chicken-McDo-Solo.png",
+      image: "IMG/macdo-chicken-mcdo-with-rice.png",
       fallback: "macdo-chicken-mcdo-with-rice.svg"
     },
     {
       name: "McSpaghetti",
       price: 75,
-      image: "https://www.mcdonalds.com.ph/storage/foods/October2023/McSpaghetti-Solo.png",
+      image: "IMG/macdo-mcspaghetti.png",
       fallback: "macdo-mcspaghetti.svg"
     },
     {
       name: "McCrispy Chicken Fillet",
       price: 99,
-      image: "https://www.mcdonalds.com.ph/storage/foods/October2023/1pc-Crispy-Chicken-Fillet-Solo.png",
+      image: "IMG/macdo-mccrispy-chicken-fillet.png",
       fallback: "macdo-mccrispy-chicken-fillet.svg"
     },
     {
       name: "French Fries",
       price: 65,
-      image: "https://www.mcdonalds.com.ph/storage/foods/October2023/Fries-Medium.png",
+      image: "IMG/macdo-french-fries.png",
       fallback: "macdo-french-fries.svg"
     },
     {
       name: "Apple Pie",
       price: 45,
-      image: "https://www.mcdonalds.com.ph/storage/foods/October2023/Apple-Pie.png",
+      image: "IMG/macdo-apple-pie.png",
       fallback: "macdo-apple-pie.svg"
     },
     {
       name: "McFlurry",
       price: 59,
-      image: "https://www.mcdonalds.com.ph/storage/foods/October2023/McFlurry-with-Oreo.png",
+      image: "IMG/macdo-mcflurry.png",
       fallback: "macdo-mcflurry.svg"
     },
     {
       name: "Iced Coffee",
       price: 69,
-      image: "https://www.mcdonalds.com.ph/storage/foods/October2023/McCafe-Iced-Coffee-Original.png",
+      image: "IMG/macdo-iced-coffee.png",
       fallback: "macdo-iced-coffee.svg"
     }
   ],
@@ -146,61 +146,61 @@ const shopProducts = {
     {
       name: "Pecho Solo",
       price: 149,
-      image: "https://www.manginasal.ph/wp-content/uploads/2023/08/Chicken-Inasal-Large-Pecho-Solo.png",
+      image: "IMG/manginasal-pecho-solo.png",
       fallback: "manginasal-pecho-solo.svg"
     },
     {
       name: "Paa Solo",
       price: 139,
-      image: "https://www.manginasal.ph/wp-content/uploads/2023/08/Chicken-Inasal-Regular-Paa-Solo.png",
+      image: "IMG/manginasal-paa-solo.png",
       fallback: "manginasal-paa-solo.svg"
     },
     {
       name: "Pork BBQ",
       price: 99,
-      image: "https://www.manginasal.ph/wp-content/uploads/2023/08/2-pc-Pork-BBQ-with-Spiced-Vinegar.png",
+      image: "IMG/manginasal-pork-bbq.png",
       fallback: "manginasal-pork-bbq.svg"
     },
     {
       name: "Pork Sisig",
       price: 129,
-      image: "https://www.manginasal.ph/wp-content/uploads/2023/08/Pork-Sisig-Solo.png",
+      image: "IMG/manginasal-pork-sisig.png",
       fallback: "manginasal-pork-sisig.svg"
     },
     {
       name: "Grilled Liempo",
       price: 159,
-      image: "https://www.manginasal.ph/wp-content/uploads/2023/08/Grilled-Liempo-Solo.png",
+      image: "IMG/manginasal-grilled-liempo.png",
       fallback: "manginasal-grilled-liempo.svg"
     },
     {
       name: "Chicken Inasal Family Size",
       price: 299,
-      image: "https://www.manginasal.ph/wp-content/uploads/2023/08/Chicken-Inasal-Buddy-Size.png",
+      image: "IMG/manginasal-chicken-inasal-family-size.png",
       fallback: "manginasal-chicken-inasal-family-size.svg"
     },
     {
       name: "Palabok",
       price: 89,
-      image: "https://www.manginasal.ph/wp-content/uploads/2023/08/Palabok-Solo.png",
+      image: "IMG/manginasal-palabok.png",
       fallback: "manginasal-palabok.svg"
     },
     {
       name: "Pancit",
       price: 99,
-      image: "https://www.manginasal.ph/wp-content/uploads/2023/08/Lumpiang-Togue-with-Palabok.png",
+      image: "IMG/manginasal-pancit.png",
       fallback: "manginasal-pancit.svg"
     },
     {
       name: "Halo-Halo",
       price: 79,
-      image: "https://www.manginasal.ph/wp-content/uploads/2023/08/Extra-Creamy-Halo-Halo-Regular.png",
+      image: "IMG/manginasal-halo-halo.png",
       fallback: "manginasal-halo-halo.svg"
     },
     {
       name: "Iced Tea",
       price: 39,
-      image: "https://www.manginasal.ph/wp-content/uploads/2023/08/Red-Iced-Tea.png",
+      image: "IMG/manginasal-iced-tea.png",
       fallback: "manginasal-iced-tea.svg"
     }
   ],
@@ -208,61 +208,61 @@ const shopProducts = {
     {
       name: "Original Recipe Chicken",
       price: 99,
-      image: "https://www.kfc.com.ph/Content/OnlineOrderingImages/Menu/Items/1PC_OR_CHICKEN.png",
+      image: "IMG/kfc-original-recipe-chicken.png",
       fallback: "kfc-original-recipe-chicken.svg"
     },
     {
       name: "Hot & Crispy Chicken",
       price: 105,
-      image: "https://www.kfc.com.ph/Content/OnlineOrderingImages/Menu/Items/1PC_HC_CHICKEN.png",
+      image: "IMG/kfc-hot-crispy-chicken.png",
       fallback: "kfc-hot-crispy-chicken.svg"
     },
     {
       name: "Zinger Burger",
       price: 149,
-      image: "https://www.kfc.com.ph/Content/OnlineOrderingImages/Menu/Items/ZINGER.png",
+      image: "IMG/kfc-zinger-burger.png",
       fallback: "kfc-zinger-burger.svg"
     },
     {
       name: "Famous Bowl",
       price: 99,
-      image: "https://www.kfc.com.ph/Content/OnlineOrderingImages/Menu/Items/FAMOUS_BOWL.png",
+      image: "IMG/kfc-famous-bowl.png",
       fallback: "kfc-famous-bowl.svg"
     },
     {
       name: "Chicken Sandwich",
       price: 129,
-      image: "https://www.kfc.com.ph/Content/OnlineOrderingImages/Menu/Items/ORIGINAL_RECIPE_SNACKER.png",
+      image: "IMG/kfc-chicken-sandwich.png",
       fallback: "kfc-chicken-sandwich.svg"
     },
     {
       name: "Chicken Shots",
       price: 79,
-      image: "https://www.kfc.com.ph/Content/OnlineOrderingImages/Menu/Items/REGULAR_SHOTS.png",
+      image: "IMG/kfc-chicken-shots.png",
       fallback: "kfc-chicken-shots.svg"
     },
     {
       name: "Fries",
       price: 59,
-      image: "https://www.kfc.com.ph/Content/OnlineOrderingImages/Menu/Items/REGULAR_FRIES.png",
+      image: "IMG/kfc-fries.png",
       fallback: "kfc-fries.svg"
     },
     {
       name: "Coleslaw",
       price: 49,
-      image: "https://www.kfc.com.ph/Content/OnlineOrderingImages/Menu/Items/REGULAR_COLESLAW.png",
+      image: "IMG/kfc-coleslaw.png",
       fallback: "kfc-coleslaw.svg"
     },
     {
       name: "Chocolate Sundae",
       price: 45,
-      image: "https://www.kfc.com.ph/Content/OnlineOrderingImages/Menu/Items/CHOCO_SUNDAE.png",
+      image: "IMG/kfc-chocolate-sundae.png",
       fallback: "kfc-chocolate-sundae.svg"
     },
     {
       name: "Iced Tea",
       price: 45,
-      image: "https://www.kfc.com.ph/Content/OnlineOrderingImages/Menu/Items/ICED_TEA.png",
+      image: "IMG/kfc-iced-tea.png",
       fallback: "kfc-iced-tea.svg"
     }
   ],
@@ -270,61 +270,61 @@ const shopProducts = {
     {
       name: "Crispy Pata",
       price: 699,
-      image: "https://www.kuyaj.ph/wp-content/uploads/2021/06/Crispy-Pata.jpg",
+      image: "IMG/kuyaj-crispy-pata.jpg",
       fallback: "kuyaj-crispy-pata.svg"
     },
     {
       name: "Kare-Kare",
       price: 299,
-      image: "https://www.kuyaj.ph/wp-content/uploads/2021/06/Beef-Kare-Kare.jpg",
+      image: "IMG/kuyaj-kare-kare.jpg",
       fallback: "kuyaj-kare-kare.svg"
     },
     {
       name: "Sinigang na Baboy",
       price: 249,
-      image: "https://www.kuyaj.ph/wp-content/uploads/2021/06/Pork-Sinigang.jpg",
+      image: "IMG/kuyaj-sinigang-na-baboy.jpg",
       fallback: "kuyaj-sinigang-na-baboy.svg"
     },
     {
       name: "Lechon Kawali",
       price: 259,
-      image: "https://www.kuyaj.ph/wp-content/uploads/2021/06/Lechon-Kawali.jpg",
+      image: "IMG/kuyaj-lechon-kawali.jpg",
       fallback: "kuyaj-lechon-kawali.svg"
     },
     {
       name: "Pancit Canton",
       price: 199,
-      image: "https://www.kuyaj.ph/wp-content/uploads/2021/06/Pancit-Canton.jpg",
+      image: "IMG/kuyaj-pancit-canton.jpg",
       fallback: "kuyaj-pancit-canton.svg"
     },
     {
       name: "Garlic Rice",
       price: 55,
-      image: "https://www.kuyaj.ph/wp-content/uploads/2021/06/Garlic-Rice.jpg",
+      image: "IMG/kuyaj-garlic-rice.jpg",
       fallback: "kuyaj-garlic-rice.svg"
     },
     {
       name: "Crispy Shrimp",
       price: 259,
-      image: "https://www.kuyaj.ph/wp-content/uploads/2021/06/Crispy-Shrimp.jpg",
+      image: "IMG/kuyaj-crispy-shrimp.jpg",
       fallback: "kuyaj-crispy-shrimp.svg"
     },
     {
       name: "Halo-Halo",
       price: 99,
-      image: "https://www.kuyaj.ph/wp-content/uploads/2021/06/Halo-Halo-Espesyal.jpg",
+      image: "IMG/kuyaj-halo-halo.jpg",
       fallback: "kuyaj-halo-halo.svg"
     },
     {
       name: "Buko Pandan",
       price: 89,
-      image: "https://www.kuyaj.ph/wp-content/uploads/2021/06/Buko-Pandan.jpg",
+      image: "IMG/kuyaj-buko-pandan.jpg",
       fallback: "kuyaj-buko-pandan.svg"
     },
     {
       name: "Calamansi Juice",
       price: 65,
-      image: "https://www.kuyaj.ph/wp-content/uploads/2021/06/Calamansi-Juice.jpg",
+      image: "IMG/kuyaj-calamansi-juice.jpg",
       fallback: "kuyaj-calamansi-juice.svg"
     }
   ],
@@ -332,61 +332,61 @@ const shopProducts = {
     {
       name: "Overload Hawaiian Pizza",
       price: 199,
-      image: "https://www.greenwich.com.ph/images/menu/pizza/hawaiian-overload.png",
+      image: "IMG/greenwich-overload-hawaiian-pizza.png",
       fallback: "greenwich-overload-hawaiian-pizza.svg"
     },
     {
       name: "All-In Overload Pizza",
       price: 219,
-      image: "https://www.greenwich.com.ph/images/menu/pizza/all-in-overload.png",
+      image: "IMG/greenwich-all-in-overload-pizza.png",
       fallback: "greenwich-all-in-overload-pizza.svg"
     },
     {
       name: "Beef and Mushroom Pizza",
       price: 199,
-      image: "https://www.greenwich.com.ph/images/menu/pizza/beef-and-mushroom.png",
+      image: "IMG/greenwich-beef-and-mushroom-pizza.png",
       fallback: "greenwich-beef-and-mushroom-pizza.svg"
     },
     {
       name: "Lasagna Supreme",
       price: 119,
-      image: "https://www.greenwich.com.ph/images/menu/pasta/lasagna-supreme.png",
+      image: "IMG/greenwich-lasagna-supreme.png",
       fallback: "greenwich-lasagna-supreme.svg"
     },
     {
       name: "Carbonara",
       price: 129,
-      image: "https://www.greenwich.com.ph/images/menu/pasta/creamy-bacon-carbonara.png",
+      image: "IMG/greenwich-carbonara.png",
       fallback: "greenwich-carbonara.svg"
     },
     {
       name: "Creamy Spinach Pizza",
       price: 199,
-      image: "https://www.greenwich.com.ph/images/menu/pizza/creamy-spinach.png",
+      image: "IMG/greenwich-creamy-spinach-pizza.png",
       fallback: "greenwich-creamy-spinach-pizza.svg"
     },
     {
       name: "Garlic Bread",
       price: 59,
-      image: "https://www.greenwich.com.ph/images/menu/sides/garlic-bread.png",
+      image: "IMG/greenwich-garlic-bread.png",
       fallback: "greenwich-garlic-bread.svg"
     },
     {
       name: "Chicken Wings",
       price: 149,
-      image: "https://www.greenwich.com.ph/images/menu/chicken/honey-glazed-chicken-wings.png",
+      image: "IMG/greenwich-chicken-wings.png",
       fallback: "greenwich-chicken-wings.svg"
     },
     {
       name: "Potato Waves",
       price: 69,
-      image: "https://www.greenwich.com.ph/images/menu/sides/potato-waves.png",
+      image: "IMG/greenwich-potato-waves.png",
       fallback: "greenwich-potato-waves.svg"
     },
     {
       name: "Iced Tea",
       price: 45,
-      image: "https://www.greenwich.com.ph/images/menu/drinks/iced-tea.png",
+      image: "IMG/greenwich-iced-tea.png",
       fallback: "greenwich-iced-tea.svg"
     }
   ],
@@ -394,61 +394,61 @@ const shopProducts = {
     {
       name: "Caffè Latte",
       price: 170,
-      image: "https://starbucks.ph/seed_data/HESP_CaffeLatte.jpg",
+      image: "IMG/starbucks-caff-latte.jpg",
       fallback: "starbucks-caff-latte.svg"
     },
     {
       name: "Caramel Macchiato",
       price: 190,
-      image: "https://starbucks.ph/seed_data/HESP_CaramelMacchiato.jpg",
+      image: "IMG/starbucks-caramel-macchiato.jpg",
       fallback: "starbucks-caramel-macchiato.svg"
     },
     {
       name: "Java Chip Frappuccino",
       price: 200,
-      image: "https://starbucks.ph/seed_data/FRAP_JavaChipFrappuccino.jpg",
+      image: "IMG/starbucks-java-chip-frappuccino.jpg",
       fallback: "starbucks-java-chip-frappuccino.svg"
     },
     {
       name: "Mocha Frappuccino",
       price: 195,
-      image: "https://starbucks.ph/seed_data/FRAP_MochaFrappuccino.jpg",
+      image: "IMG/starbucks-mocha-frappuccino.jpg",
       fallback: "starbucks-mocha-frappuccino.svg"
     },
     {
       name: "Iced Americano",
       price: 150,
-      image: "https://starbucks.ph/seed_data/ICESP_IcedCaffeAmericano.jpg",
+      image: "IMG/starbucks-iced-americano.jpg",
       fallback: "starbucks-iced-americano.svg"
     },
     {
       name: "Cold Brew",
       price: 175,
-      image: "https://starbucks.ph/seed_data/CBRW_ColdBrew.jpg",
+      image: "IMG/starbucks-cold-brew.jpg",
       fallback: "starbucks-cold-brew.svg"
     },
     {
       name: "Chocolate Cream Chip",
       price: 200,
-      image: "https://starbucks.ph/seed_data/FRAP_ChocolateCreamChipFrappuccino.jpg",
+      image: "IMG/starbucks-chocolate-cream-chip.jpg",
       fallback: "starbucks-chocolate-cream-chip.svg"
     },
     {
       name: "Blueberry Muffin",
       price: 105,
-      image: "https://starbucks.ph/seed_data/FOOD_BlueberryMuffin.jpg",
+      image: "IMG/starbucks-blueberry-muffin.jpg",
       fallback: "starbucks-blueberry-muffin.svg"
     },
     {
       name: "Chocolate Chip Cookie",
       price: 95,
-      image: "https://starbucks.ph/seed_data/FOOD_ChocolateChipCookie.jpg",
+      image: "IMG/starbucks-chocolate-chip-cookie.jpg",
       fallback: "starbucks-chocolate-chip-cookie.svg"
     },
     {
       name: "Classic Tuna Sandwich",
       price: 165,
-      image: "https://starbucks.ph/seed_data/FOOD_ClassicTunaPandesal.jpg",
+      image: "IMG/starbucks-classic-tuna-sandwich.jpg",
       fallback: "starbucks-classic-tuna-sandwich.svg"
     }
   ],
