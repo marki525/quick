@@ -3,13 +3,13 @@
 //    Replace the placeholder names and roles below with your actual members!
 // ============================================================================
 const groupMembers = [
-  { name: "Member 1 Cruz", role: "Leader / Developer" },
-  { name: "Member 2 Goliman", role: "Assistant Developer" },
-  { name: "Member 3 Amparado", role: "Research" },
-  { name: "Member 4 Flores", role: "PPT Manager" },
-  { name: "Member 5 Amida", role: "PPT" },
-  {name: "Member 6 Laroya", role:"PPT"},
-  {name: "Member 7 Eustaquio", role:"PPT"}
+  { name: "Cruz", role: "Leader / Developer" },
+  { name: "Goliman", role: "Assistant Developer" },
+  { name: "Amparado", role: "Research" },
+  { name: "Flores", role: "PPT Manager" },
+  { name: "Amida", role: "PPT" },
+  {name: "Laroya", role:"PPT"},
+  {name: "Eustaquio", role:"PPT"}
 ];
 
 // ============================================================================
