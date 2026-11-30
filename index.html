@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0F1C2E">
+  <link rel="stylesheet" href="css/index.css">
+  <title>Quick Bite Shop</title>
+</head>
+<body>
+ <header id="header">
+    <h3 id="headerTitle">Quick Bite Shop</h3>
+    <nav id="navs">
+      <a href="#home" class="navLink" id="homeLink">Home</a>
+      <a href="#shops" class="navLink" id="shopsLink">Shops</a>
+      <button class="navLink searchToggle" id="searchIcon" type="button" aria-label="Show shop search">⌕</button>
+    </nav>
+  </header>
+
+<main id="menu1">
+    <section id="banner">
+      <div class="bannerText"><h1>Order your cravings now!</h1><p>Your favorite bites in one place.</p></div>
+      <img src="IMG/img2.jpeg" alt="Food served on a table">
+    </section>
+    <div id="searchBarContainer"><input type="search" placeholder="Search for shops..." id="searchBar" aria-label="Search shops"></div>
+    <h2 id="shopsHeader">Shops</h2>
+    <section id="shops" aria-label="Restaurant shops">
+      <button class="shopListing" data-shop="jollibee"><img src="IMG/Jollibee.png" alt=""><h5>Jollibee</h5></button>
+      <button class="shopListing" data-shop="macdo"><img src="IMG/macdo.png" alt=""><h5>McDonald's</h5></button>
+      <button class="shopListing" data-shop="manginasal"><img src="IMG/mangInasal.png" alt=""><h5>Mang Inasal</h5></button>
+      <button class="shopListing" data-shop="kfc"><img src="IMG/kfc.jpeg" alt=""><h5>KFC</h5></button>
+      <button class="shopListing" data-shop="kuyaj"><img src="IMG/kuyaj.jpeg" alt=""><h5>Kuya J Restaurant</h5></button>
+      <button class="shopListing" data-shop="greenwich"><img src="IMG/greenwich.png" alt=""><h5>Greenwich</h5></button>
+      <button class="shopListing" data-shop="starbucks"><img src="IMG/starbucks.png" alt=""><h5>Starbucks</h5></button>
+<button class="shopListing otherShop" data-shop="other"><span class="otherIcon">👥</span><h5>Other (Members)</h5></button>
+    </section>
+  </main>
+
+<main id="shopPage" hidden>
+    <div class="shopPageTop"><button id="backToShops" type="button">← Shops</button><p id="shopDescription">Choose a product and add it to your cart.</p></div>
+    <section class="menus" id="productGrid" aria-label="Shop products"></section>
+    <section id="membersTemplateSection" hidden aria-label="Group Members"></section>
+    <p id="emptyShopMessage" hidden>This shop is empty for now. Check back later!</p>
+  </main>
+
+ <button id="cartBtn" type="button" aria-label="Open shopping cart">
+    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#0F1C2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.6 12.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6L22 7H5"/></svg>
+    <span id="cartCount">0</span>
+  </button>
+
+<main id="cart" hidden>
+    <div class="cartPanel">
+      <div class="cartHeading"><button id="backFromCart" type="button">← Back</button><h2>Shopping Cart</h2></div>
+      <div id="cartItems"><p class="emptyCartMessage">Your cart is empty.</p></div>
+      <div id="cartTotal">
+        <h3>Total: ₱<span id="totalAmount">0.00</span></h3>
+        <button id="checkoutBtn" type="button">Checkout</button>
+        <!-- Checkout popup appears below the Checkout button. -->
+        <div id="checkoutPopup" hidden>
+          <h3>Order Confirmation</h3><p>Review your order before confirming.</p>
+          <p>Total: ₱<strong id="checkoutTotal">0.00</strong></p>
+          <div class="checkoutPopupActions"><button id="confirmOrder" type="button">Confirm Order</button><button id="cancelOrder" type="button">Cancel</button></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="footer"><h3>Quick Bite Shop</h3><p>Group 3 · 2024</p></footer>
+  <script src="js/index.js"></script>
+</body>
+</html>
